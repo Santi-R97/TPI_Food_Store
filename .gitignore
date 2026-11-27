@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# Variables privadas
+.env
+.env.*
+!.env.example
+
+# Node.js
+node_modules/
+dist/
+.vite/
+coverage/
+
+# Archivos temporales
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Datos locales
+*.db
+*.sqlite
+*.sqlite3
+
+# Archivos temporales de Python
+*.egg-info/
+build/

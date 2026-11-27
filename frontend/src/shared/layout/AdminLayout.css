@@ -1,0 +1,14 @@
+/*
+ * Las pantallas administrativas anteriores
+ * tienen sus propias cabeceras.
+ *
+ * Ahora utilizamos una cabecera compartida
+ * mediante AdminLayout.
+ *
+ * Ocultamos únicamente esas cabeceras antiguas
+ * para evitar mostrar dos menús.
+ */
+
+.admin-content > main > header {
+  display: none;
+}
