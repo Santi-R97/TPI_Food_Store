@@ -357,9 +357,7 @@ Se pueden realizar las siguientes pruebas:
 
 ## 14. Repositorio de GitHub
 
-**URL del repositorio público:**
-
-PENDIENTE_DE_AGREGAR_URL_DE_GITHUB
+https://github.com/Santi-R97/TPI_Food_Store.git
 
 ---
 
